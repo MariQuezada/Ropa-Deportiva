@@ -1,0 +1,15 @@
+.naveg{
+    background-color: black;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+.gap{
+    gap: 5vw;
+
+}
+
+.icono{
+    &:hover{
+        background-color: rgb(87, 87, 87);
+    }
+}

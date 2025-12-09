@@ -1,0 +1,171 @@
+@use "variables" as v; 
+.main_compras{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 5vw;
+    padding-top: 15vh;
+
+    h2.sub_main_com{
+    @include v.h2ComFav(500, 30px, 3vw, 3vw, 2px solid dimgray);
+    }
+
+    .section_main_compras{
+    display: grid;
+    grid-template-areas: 
+    "img_carrito"
+    "desc_compra"
+    "int_compra"
+    "button";
+    place-items: center; 
+    text-align: center;
+    gap: 1vw;
+
+    .img_main_carrito{
+    grid-area: img_carrito;
+    width: 5vw;              
+    height: auto;
+    }
+
+    .descripcion_compras{
+        grid-area: desc_compra;
+        @include v.descripFavCom(450, 16px);
+    }
+
+    .introductor_a_comprar{
+    grid-area: int_compra;
+    font-weight: 300;
+    font-size: 16px;
+    color: #575757;
+    }
+
+    .button_compra{
+    grid-area: button;
+        background: black;
+        color: white;
+        padding: 0.8rem;
+        border: 1px solid #353535;
+        border-radius: 8px;
+        font-size: 1rem;
+        width: 16%;
+    } 
+
+}
+    .contenedor_articulos_recomend{
+    padding: 4vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    align-items: center;
+
+    .h2_recomendaciones{
+        font-size: 26px;
+        font-weight: 500;
+    }
+
+    .recomend_articulos{
+        display: flex;
+        flex-direction: row;
+        gap: 1vw;
+
+    .sectiones_prduc_recomend{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5vw;
+
+    .img_recomend{
+        width: 15vw;
+        height: auto;
+        flex-direction: row;
+        }
+
+        .descripcion_productos_recomend{
+        font-size: 15px;
+        font-weight: 300;
+        }
+
+        .precio_produc_recomend{
+        font-size: 15px;
+                font-weight: 500;   
+        }
+    }
+    }
+    }
+    }
+
+
+
+    @include v.mobile{
+    .main_compras {
+    padding-top: 12vh;
+    gap: 6vh;
+
+    h2.sub_main_com {
+        font-size: 22px;
+        text-align: center;
+        border-bottom: 1px solid dimgray;
+        padding-bottom: 15px;
+    }
+
+    .section_main_compras {
+        gap: 1vh;
+
+        .img_main_carrito {
+        width: 20vw;
+        height: auto;
+        }
+
+    .descripcion_compras {
+        font-size: 14px;
+        text-align: center;
+        padding: 0 4vw;
+    }
+
+        .introductor_a_comprar {
+        display: none;
+    }
+
+    .button_compra {
+        width: 90%;
+        font-size: 1rem;
+        padding: 1rem;
+        border-radius: 10px;
+        }
+    }
+
+    .contenedor_articulos_recomend {
+        padding: 5vw;
+        gap: 5vh;
+
+        .h2_recomendaciones {
+        font-size: 20px;
+        text-align: center;
+        }
+
+        .recomend_articulos {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        gap: 5vw;
+        justify-items: center;
+
+        .sectiones_prduc_recomend {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2vh;
+
+        .img_recomend {
+            width: 40vw;
+            height: auto;
+        }
+
+        .descripcion_productos_recomend,
+        .precio_produc_recomend {
+            font-size: 13px;
+            text-align: center;
+            }
+        }
+    }
+}
+}
+}

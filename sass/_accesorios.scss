@@ -1,0 +1,85 @@
+@use "variables" as v;
+
+.main_accesorios{
+    @extend %mainProductos;
+
+    .img_fondo_acces{
+        width: 100vw;
+        height: auto;
+    }
+
+    .productos_accesorios{
+        @extend %divProductos;
+        section.sectiones_produc_acces{
+            @extend %sectionesProductos;
+        }
+        img.img_main_acces{
+        @extend %imgProductos;
+        }
+        h2 .nombre_prod_acces{
+        @extend %h2Productos;
+        }
+        .descripcion_productos_acces{
+                @extend %descripcionProd;
+        }
+        .precio_produc_acces{
+                @extend %precioProd;
+}
+}
+}
+
+
+
+    @include v.mobile{
+        .main_accesorios{
+        padding-left: 0;
+        padding-right: 0;
+        }
+
+
+.productos_accesorios{
+    padding-left: 0;
+    padding-right: 0;
+    gap: 0.1px;
+
+
+}    
+.img_fondo_paginas{
+    width: 100%;
+    height: auto;
+}    
+
+.divv_prod{
+
+        display: grid !important;
+        grid-template-areas: 
+". a b ."
+". c d ."
+;
+
+}
+
+.sect_pa{
+    grid-area: a;
+    
+}
+.sect_pb{
+    grid-area: b;
+    
+}
+.sect_pc{
+    grid-area: c;
+
+}
+.sect_pd{
+    grid-area: d;
+
+}
+
+.img_main_acces{
+    width: 100%;
+    height: auto;          
+    max-height: 210px; 
+
+}
+}
